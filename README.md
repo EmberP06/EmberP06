@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Ember 👋
 
-<!--
-**EmberP06/EmberP06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a computer science student building real-world tools and working toward a career in tech. 
+My interests span cybersecurity, machine learning, cloud infrastructure, and network security.
 
-Here are some ideas to get you started:
+## 🔧 Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | Description | Tech |
+|--------|-------------|------|
+| [Port Scanner with CVE Lookup](https://github.com/EmberP06/port-scanner) | Threaded network scanner that maps open ports to known CVEs via the NVD API | Python, Sockets, Threading, NVD API |
+
+## 🎯 Currently learning
+- Network security fundamentals
+- Python for security automation
+- Cloud infrastructure (AWS)
+
+## 📫 Connect with me
+- LinkedIn: https://www.linkedin.com/in/ember-pena-30613b349/
+  
